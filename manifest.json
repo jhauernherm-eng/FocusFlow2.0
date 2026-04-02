@@ -1,0 +1,47 @@
+{
+  "name": "FocusFlow - Todo App",
+  "short_name": "FocusFlow",
+  "description": "Konzentriere dich auf das Wesentliche. Eine einfache und effektive Todo-App.",
+  "start_url": "/",
+  "path": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#0b0b0f",
+  "background_color": "#0b0b0f",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "categories": ["productivity"],
+  "screenshots": [
+    {
+      "src": "screenshot-1.png",
+      "sizes": "540x720",
+      "type": "image/png",
+      "form_factor": "narrow"
+    }
+  ]
+}

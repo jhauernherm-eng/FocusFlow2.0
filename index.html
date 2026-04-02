@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0b0b0f">
+    <meta name="description" content="FocusFlow - Konzentriere dich auf das Wesentliche">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
+    <link rel="apple-touch-icon" href="icon-192.png">
+    <title>FocusFlow</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <div class="header">
+        <h1>ToDo</h1>
+        <p>Fokussiere dich auf das Wesentliche</p>
+    </div>
+
+    <div class="input-section">
+        <input id="taskInput" type="text" placeholder="Neue Aufgabe">
+        <button id="addButton">Hinzufügen</button>
+    </div>
+
+    <div id="taskSection" style="display: none;">
+        <h2 class="section-title-open">Aufgaben</h2>
+        <div id="todoList" class="todo-list">
+        </div>
+    </div>
+
+    <div id="doneSection" style="display: none;">
+        <h2 class="section-title-done">Erledigte Aufgaben</h2>
+        <div id="doneList" class="todo-list"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+<script>
+    // Service Worker registrieren für Offline-Funktionalität
+    if ("serviceWorker" in navigator) {
+        navigator.serviceWorker.register("service-worker.js").catch(err => {
+            console.log("Service Worker Registrierung fehlgeschlagen:", err);
+        });
+    }
+</script>
+
+</body>
+</html>
